@@ -2,6 +2,12 @@
 
 How do pharmaceutical sales vary across products, weekdays, and promotions, and how accurately can a supplier forecast sales value or units sold? These 22 Python notebooks accompany my MBA in Information Technology (Business Analytics) at the University of Moratuwa. My thesis was *Descriptive and Predictive Analytics of Pharmaceutical Sales – A Study on a Sri Lankan Pharmaceutical Supplier*.
 
+## Forecasting for inventory planning
+
+A supplier planning stock needs a forecast in units. Sales revenue alone can be misleading because a price change can move revenue even when customers buy the same quantity. This motivates the progression from invoice-value regression to forecasting weekly units sold.
+
+The rolling ARIMA experiment updates the forecast as new sales observations arrive. The CNN experiment uses a sequence of recent weekly sales to predict the next week. Read the two weekly quantity notebooks together to see how a statistical model and a neural network approach the same planning question.
+
 ## Three notebooks to start with
 
 1. [Promotions and weekly sales](./09.Time_Series-Pro1-Aluminum%20Hydroxide-%20Promotion%20-%20Weekly%20Sales.ipynb) explores how weekly sales for aluminum hydroxide vary with promotions.
